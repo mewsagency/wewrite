@@ -252,7 +252,7 @@ export default function AboutPage() {
             {/* Contact form */}
             <div className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
               <h3 className="font-bold text-[#1b3a6b] text-xl mb-6">Send a Message</h3>
-              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+              <form className="space-y-4" action="mailto:contact@wewrite.ca" method="post">
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-[#374151] mb-1.5">First Name</label>
